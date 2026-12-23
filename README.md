@@ -6,6 +6,16 @@ Neo-Time نرم‌افزاری سبک برایِ ویندوز است که با �
   <img src="demo.png" alt="Neo-Time Demo">
 </p>
 
+<div dir="rtl" style="text-align:right; font-family:'Vazirmatn','Vazir','Tahoma',sans-serif;">
+
+<h2 dir="rtl" style="text-align:right;">نسخهٔ اصلی</h2>
+
+برای نسخهٔ اصلی و mainline که توسط نویسندهٔ اصلی نگهداری می‌شود، از ریپوی زیر استفاده کنید: [Segah (سه‌گاه)](https://github.com/ayub-kokabi/segah)
+
+نسخهٔ این ریپو یک نسخهٔ سفارشی‌شده است و نسخهٔ رسمی پروژهٔ اصلی محسوب نمی‌شود.
+
+</div>
+
 ## دانلود
 
 آخرین نسخه برنامه را می‌توانید از این صفحه دریافت کنید:  
