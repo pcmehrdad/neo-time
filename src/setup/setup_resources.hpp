@@ -11,7 +11,7 @@ constexpr int kSplashIconResourceId = 400;
 constexpr wchar_t kAppExeName[] = L"neo-time.exe";
 constexpr wchar_t kUninstallExeName[] = L"uninstall.exe";
 constexpr wchar_t kProductName[] = L"Neo-Time";
-constexpr wchar_t kVersion[] = L"1.0.0";
+constexpr wchar_t kVersion[] = L"1.0.1";
 constexpr wchar_t kPublisher[] = L"Neo-Time";
 
 }  // namespace neotime::setup

@@ -44,7 +44,7 @@ constexpr wchar_t kTitleText[] = L"Neo-Time";
 constexpr wchar_t kSubtitleText[] =
     L"تاریخ خورشیدی، قمری، میلادی به همراه مناسبت‌ها و "
     L"تعطیلات";
-constexpr wchar_t kVersionText[] = L"نسخه ۱.۰.۰";
+constexpr wchar_t kVersionText[] = L"نسخه ۱.۰.۱";
 
 struct ColorRGB {
     uint8_t r;

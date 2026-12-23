@@ -8,7 +8,7 @@
 --   xmake format-check           verify formatting (dry run)
 
 set_project("neo-time")
-set_version("1.0.0")
+set_version("1.0.1")
 set_description("Windows 11 taskbar date popover with Jalali, Gregorian and Hijri dates (C++17)")
 set_allowedplats("windows")
 set_encodings("utf-8")
