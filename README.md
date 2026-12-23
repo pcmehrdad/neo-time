@@ -19,7 +19,7 @@ Neo-Time نرم‌افزاری سبک برایِ ویندوز است که با �
 ## دانلود
 
 آخرین نسخه برنامه را می‌توانید از این صفحه دریافت کنید:  
-[دانلود Neo-Time](https://github.com/ariadata/neo-time/releases/latest)
+[دانلود Neo-Time](https://github.com/pcmehrdad/neo-time/releases/latest)
 
 در صورت تمایل می‌توانید برنامه را خودتان کامپایل کنید.
 
