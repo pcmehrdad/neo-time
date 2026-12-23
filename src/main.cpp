@@ -60,8 +60,8 @@ int WINAPI wWinMain(_In_ HINSTANCE instance, _In_opt_ HINSTANCE previousInstance
             initialized = true;
             result = app.Run();
         } else {
-            MessageBoxW(nullptr, L"راه‌اندازی Neo-Time ممکن نشد.",
-                        L"Neo-Time", MB_OK | MB_ICONERROR);
+            MessageBoxW(nullptr, L"راه‌اندازی Neo-Time ممکن نشد.", L"Neo-Time",
+                        MB_OK | MB_ICONERROR);
         }
     }
 

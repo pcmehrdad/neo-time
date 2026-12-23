@@ -186,8 +186,8 @@ void SplashWindow::InitializeResources() {
 
     // The splash icon is a high-quality PNG embedded as RCDATA; GDI+ decodes
     // it from an in-memory stream so its alpha channel survives.
-    const HRSRC iconResource =
-        FindResourceW(instance_, MAKEINTRESOURCEW(neotime::setup::kSplashIconResourceId), RT_RCDATA);
+    const HRSRC iconResource = FindResourceW(
+        instance_, MAKEINTRESOURCEW(neotime::setup::kSplashIconResourceId), RT_RCDATA);
     if (iconResource != nullptr) {
         const HGLOBAL iconHandle = LoadResource(instance_, iconResource);
         const DWORD iconSize = SizeofResource(instance_, iconResource);
